@@ -4,6 +4,8 @@ Lekka aplikacja (Node.js + Express + vanilla JS) odwzorowująca 100% pól z
 `Formularz_VPN.xlsx` (ver. 2.0) z walidacją na żywo, obsługą PL/EN,
 autozapisem, eksportem/importem TXT i generowaniem PDF (Puppeteer).
 
+Repozytorium: https://github.com/michaszek02pl/formularzvpn2.git
+
 ## Wymagania
 
 - Node.js 18+ (testowano na v22)
