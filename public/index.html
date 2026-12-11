@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formularz Zdalnego Dostępu – ORLEN</title>
+  <link rel="icon" href="orlen.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page">
+    <header class="card card-header">
+      <img src="orlen.png" alt="ORLEN" class="logo" id="logo">
+      <div class="header-text">
+        <h1 id="doc-title">…</h1>
+        <p class="subtitle" id="doc-subtitle"></p>
+      </div>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button id="lang-pl" class="lang-btn active" type="button">PL</button>
+        <span class="lang-sep">|</span>
+        <button id="lang-en" class="lang-btn" type="button">EN</button>
+      </div>
+    </header>
+
+    <section class="card info-card" id="info-card">
+      <h2 class="info-important" id="info-important">WAŻNE!</h2>
+      <h3 id="info-conditions-title"></h3>
+      <ol class="conditions" id="info-conditions"></ol>
+      <p class="note" id="info-nextfile"></p>
+    </section>
+
+    <section class="card clients-card" id="clients-card" hidden>
+      <h2 id="clients-title">Zapamiętani klienci</h2>
+      <div class="clients-chips" id="clients-chips"></div>
+    </section>
+
+    <main class="card form-card">
+      <div class="toolbar" id="toolbar">
+        <button type="button" class="btn" id="btn-export">Eksportuj do TXT</button>
+        <button type="button" class="btn" id="btn-import">Importuj z TXT</button>
+        <input type="file" id="file-import" accept=".txt,text/plain" hidden>
+        <span class="toolbar-spacer"></span>
+        <button type="button" class="btn btn-ghost" id="btn-clear">Wyczyść pola</button>
+      </div>
+
+      <div id="form-root"><p class="loading">Ładowanie formularza…</p></div>
+
+      <div class="form-actions" id="form-actions">
+        <span class="pdf-hint" id="pdf-hint" aria-live="polite"></span>
+        <button type="button" class="btn btn-primary btn-lg btn-locked" id="btn-pdf">Generuj PDF</button>
+      </div>
+
+      <p class="pdf-note" id="pdf-note"></p>
+    </main>
+
+    <footer class="foot" id="foot"></footer>
+  </div>
+
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+
+  <script src="js/validator.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

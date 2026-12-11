@@ -1,0 +1,17 @@
+{
+  "name": "formularz-vpn",
+  "version": "1.0.0",
+  "description": "ORLEN VPN request form - lightweight bilingual web app with live validation, TXT export/import and server-side PDF generation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "screenshot": "node server.js --screenshot app/shots/now.png"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "puppeteer": "^23.11.1"
+  },
+  "devDependencies": {
+    "exceljs": "^4.4.0"
+  }
+}

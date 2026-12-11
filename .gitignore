@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Runtime output (server recreates this folder automatically)
+generated_pdfs/
+
+# Screenshot artifacts
+app/shots/
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+npm-debug.log*
+
+# Craft Anything harness artifacts (project memory, captures, activity feed)
+craft.json
+feed.json
+usage.json
+capture/
+checks/
+pinned/
+reference/
+inbox/
+investigation.cany/

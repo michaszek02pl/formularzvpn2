@@ -1,0 +1,422 @@
+{
+  "meta": {
+    "source": "Formularz_VPN.xlsx",
+    "docTitle": {
+      "pl": "FORMULARZ ZDALNEGO DOSTĘPU DO ZASOBÓW TELEINFORMATYCZNYCH",
+      "en": "REMOTE IT RESOURCES ACCESS REQUEST FORM"
+    },
+    "version": "ver. 2.0",
+    "important": { "pl": "WAŻNE!", "en": "IMPORTANT!" },
+    "conditionsTitle": {
+      "pl": "Warunki techniczne i organizacyjne uzyskania zdalnego dostępu",
+      "en": "Technical and organisational conditions for obtaining remote access"
+    },
+    "conditions": [
+      {
+        "pl": "1. Zdalny Dostęp do zasobów teleinformatycznych dla firm zewnętrznych jest przyznawany wyłącznie po podpisaniu Porozumienia o udostępnieniu zdalnego dostępu do zasobów teleinformatycznych (Porozumienie) oraz po spełnieniu przez firmę zewnętrzną wymagań bezpieczeństwa określonych w Porozumieniu. Dokument ten jest wystandaryzowany i modyfikacja jego zapisów w części głównej jest niedopuszczalna bez dodatkowej konsultacji z Działem Bezpieczeństwa IT.",
+        "en": "1. Remote Access to IT resources for external companies is granted only after signing the Agreement on providing remote access to IT resources (the \"Agreement\") and after the external company meets the security requirements specified in the Agreement. The document is standardised and modifying its main part is not allowed without additional consultation with the IT Security Department."
+      },
+      {
+        "pl": "2. Osoba wnioskująca o Zdalny Dostęp po stronie ORLEN lub Spółki z Grupy Kapitałowej ORLEN zobowiązana jest do wygenerowania zgłoszenia w systemie Help Desk ( Informatyka / Środowisko pracy użytkownika /Zdalny dostęp VPN do sieci ORLEN dla partnerów ) po wcześniejszej konsultacji z Partnerem wobec którego będzie realizowany dostęp VPN celem weryfikacji aktualności danych formularza.",
+        "en": "2. The person requesting Remote Access on the ORLEN or ORLEN Capital Group Company side is obliged to generate a ticket in the Help Desk system (IT / User work environment / VPN remote access to ORLEN network for partners), after prior consultation with the Partner for whom VPN access will be provided, in order to verify that the form data is current."
+      },
+      {
+        "pl": "3. Prawidłowe wypełnienie WSZYSTKICH niezbędnych informacji w formularzu dostępnym w formie załącznika ma bezpośredni wpływ na czas realizacji wniosku, a brak danych może skutkować odrzuceniem wniosku.",
+        "en": "3. Correctly filling in ALL required information in the form available as an attachment directly affects the processing time of the request, and missing data may result in the request being rejected."
+      },
+      {
+        "pl": "4. Porozumienie stanowi dokument formalny ( Umowa ) podpisany pomiędzy ORLEN S.A. a firmą zewnętrzną.",
+        "en": "4. The Agreement is a formal document (the \"Contract\") signed between ORLEN S.A. and the external company."
+      },
+      {
+        "pl": "5. Wszystkie informacje dotyczące parametrów Zdalnego Dostępu oraz niezbędne środki uwierzytelniające zostaną przekazane osobom uprawnionym do korzystania ze Zdalnego Dostępu lub wskazanemu przedstawicielowi firmy zewnętrznej w terminie do 10 dni roboczych od daty podpisania Porozumienia.",
+        "en": "5. All information regarding Remote Access parameters and the necessary authentication means will be delivered to the persons authorised to use Remote Access or to the designated representative of the external company within 10 business days from the date the Agreement is signed."
+      }
+    ],
+    "rightColumnNote": {
+      "pl": "Wartości do pól w formularzu / uwagi: Pola oznaczone gwiazdką (*) są wymagane do realizacji wniosku.",
+      "en": "Field values / remarks: fields marked with an asterisk (*) are required to process the request."
+    },
+    "nextFileNote": {
+      "pl": "Przedstawiciel (osoba kontaktowa) musi posiadać założone konto w systemie wymiany plików NextFile (nextfile.orlen.pl). Bez spełnienia wskazanego warunku wysyłka dokumentów nie będzie możliwa, co wiąże się z brakiem przydzielenia dostępu VPN.",
+      "en": "The Representative (contact person) must have an account in the NextFile file exchange system (nextfile.orlen.pl). Without meeting this condition, sending documents will not be possible, which means VPN access will not be granted."
+    },
+    "scopeImportant": {
+      "pl": "1. dostęp do usług innych niż http, https, sap, oracle, sql wymagają dodatkowej konsultacji z Działem Bezpieczeństwa IT\n2. dostęp do systemów produkcyjnych ORLEN oraz systemów automatyki przemysłowej wymaga dodatkowej konsultacji z Działem Bezpieczeństwa IT",
+      "en": "1. Access to services other than http, https, sap, oracle, sql requires additional consultation with the IT Security Department\n2. Access to ORLEN production systems and industrial automation systems requires additional consultation with the IT Security Department"
+    },
+    "tablesNote": {
+      "pl": "W poniższych tabelach w jednym wierszu może znajdować się adekwatnie do przeznaczenia tabeli tylko jeden serwer lub jedna osoba.",
+      "en": "In the tables below, each row may contain only one server or one person, as appropriate for the purpose of the table."
+    },
+    "legend": [
+      {
+        "pl": "§ Nazwa zasobu: nazwa serwera lub adres systemu, aplikacji lub usługi do którego ma zostać przydzielony Zdalny Dostęp",
+        "en": "§ Resource name: the name of the server or the address of the system, application or service to which Remote Access is to be granted"
+      },
+      {
+        "pl": "§ Usługa/Port: nazwa usługi oraz numer portu do którego będzie udostępniony dostęp",
+        "en": "§ Service/Port: the name of the service and the port number to which access will be provided"
+      },
+      {
+        "pl": "§ Adres IP: adres IP urządzenia, które wchodzi w skład danego systemu, np. adres IP serwera testowego",
+        "en": "§ IP address: the IP address of a device that is part of the given system, e.g. the IP address of a test server"
+      }
+    ]
+  },
+  "lists": {
+    "TAKNIE": { "pl": ["TAK", "NIE"], "en": ["YES", "NO"], "values": ["TAK", "NIE"] },
+    "REQUEST_TYPE": {
+      "pl": ["NOWY DOSTĘP", "MODYFIKACJA DOSTĘPU", "PRZEDŁUŻENIE DOSTĘPU"],
+      "en": ["NEW ACCESS", "ACCESS MODIFICATION", "ACCESS EXTENSION"],
+      "values": ["NOWY DOSTĘP", "MODYFIKACJA DOSTĘPU", "PRZEDŁUŻENIE DOSTĘPU"]
+    },
+    "OS": { "pl": ["Windows", "Linux"], "en": ["Windows", "Linux"], "values": ["Windows", "Linux"] },
+    "ENV": { "pl": ["PROD", "TEST", "ROZWÓJ"], "en": ["PROD", "TEST", "DEVELOPMENT"], "values": ["PROD", "TEST", "ROZWÓJ"] },
+    "PERM": { "pl": ["Użytkownik", "Administrator"], "en": ["User", "Administrator"], "values": ["Użytkownik", "Administrator"] },
+    "MOD": { "pl": ["Bez zmian", "Usunięcie", "Dodanie"], "en": ["No change", "Removal", "Addition"], "values": ["Bez zmian", "Usunięcie", "Dodanie"] }
+  },
+  "sections": [
+    {
+      "id": "contract",
+      "title": {
+        "pl": "Dane identyfikacyjne umowy na podstawie której ma zostać lub został przydzielony Zdalny Dostęp",
+        "en": "Identification data of the contract on the basis of which Remote Access is to be or has been granted"
+      },
+      "fields": [
+        {
+          "key": "is_framework_contract", "excel": "C10", "type": "select", "list": "TAKNIE", "width": "half",
+          "label": { "pl": "Czy umowa ramowa?", "en": "Is it a framework contract?" },
+          "required": true
+        },
+        {
+          "key": "is_annex", "excel": "C11", "type": "select", "list": "TAKNIE", "width": "half",
+          "label": { "pl": "Czy aneks do umowy ramowej?", "en": "Is it an annex to a framework contract?" },
+          "required": true
+        },
+        {
+          "key": "is_order_to_framework", "excel": "C12", "type": "select", "list": "TAKNIE", "width": "half",
+          "label": { "pl": "Czy zamówienie do umowy ramowej?", "en": "Is it an order against a framework contract?" },
+          "required": true
+        },
+        {
+          "key": "contract_number", "excel": "C13", "type": "text", "width": "half",
+          "label": { "pl": "Numer umowy", "en": "Contract number" },
+          "placeholder": { "pl": "np. UM/2026/15", "en": "e.g. UM/2026/15" },
+          "required": true,
+          "validation": "contractNo",
+          "hint": { "pl": "Numer porozumienia (umowy) z firmą zewnętrzną.", "en": "Number of the agreement (contract) with the external company." }
+        },
+        {
+          "key": "contract_date", "excel": "C14", "type": "date", "width": "half",
+          "label": { "pl": "Umowa z dnia", "en": "Contract dated" },
+          "required": true,
+          "validation": "dateMin2000",
+          "hint": { "pl": "Data zawarcia umowy (rok-miesiąc-dzień).", "en": "Date the contract was concluded (yyyy-mm-dd)." }
+        },
+        {
+          "key": "order_number", "excel": "C15", "type": "text", "width": "half",
+          "label": { "pl": "Numer zamówienia", "en": "Order number" },
+          "placeholder": { "pl": "np. ZAM/2026/101", "en": "e.g. ZAM/2026/101" },
+          "requiredWhen": { "key": "is_order_to_framework", "equals": "TAK" },
+          "validation": "contractNo",
+          "hint": { "pl": "Wymagane, jeśli wybrano „TAK” przy zamówieniu do umowy ramowej.", "en": "Required if 'YES' was selected for an order against a framework contract." }
+        },
+        {
+          "key": "order_date", "excel": "C16", "type": "date", "width": "half",
+          "label": { "pl": "Zamówienie z dnia", "en": "Order dated" },
+          "requiredWhen": { "key": "is_order_to_framework", "equals": "TAK" },
+          "validation": "dateMin2000",
+          "hint": { "pl": "Data zamówienia (rok-miesiąc-dzień).", "en": "Order date (yyyy-mm-dd)." }
+        },
+        {
+          "key": "contract_parties", "excel": "C17", "type": "text", "width": "full",
+          "label": { "pl": "Zawarta/zawarte pomiędzy", "en": "Concluded between" },
+          "placeholder": { "pl": "np. ORLEN S.A. i Nazwa Firmy Sp. z o.o.", "en": "e.g. ORLEN S.A. and Company Name Ltd." },
+          "required": true
+        },
+        {
+          "key": "contract_subject", "excel": "C18", "type": "textarea", "width": "full",
+          "label": { "pl": "Przedmiot umowy/zamówienia", "en": "Subject of the contract/order" },
+          "required": true
+        },
+        {
+          "key": "contract_validity_date", "excel": "C19", "type": "date", "width": "half",
+          "label": { "pl": "Data obowiązywania umowy/zamówienia", "en": "Contract/order validity date" },
+          "required": true,
+          "validation": "dateMin2000",
+          "hint": { "pl": "Do kiedy obowiązuje umowa/zamówienie (rok-miesiąc-dzień).", "en": "Until when the contract/order is valid (yyyy-mm-dd)." }
+        },
+        {
+          "key": "protected_info_access", "excel": "C20", "type": "select", "list": "TAKNIE", "width": "half",
+          "label": { "pl": "Dostęp do Informacji Chronionych przetwarzanych w udostępnianych zasobach teleinformatycznych", "en": "Access to Protected Information processed in the shared IT resources" },
+          "required": true
+        },
+        {
+          "key": "it_security_opinion", "excel": "C21", "type": "select", "list": "TAKNIE", "width": "half",
+          "label": { "pl": "Czy umowa była opiniowana przez Dział Bezpieczeństwa IT?", "en": "Was the contract opined by the IT Security Department?" },
+          "required": true
+        },
+        {
+          "key": "it_security_person", "excel": "C22", "type": "text", "width": "half",
+          "label": { "pl": "Osoba opiniująca z Działu Bezpieczeństwa IT", "en": "Reviewer from the IT Security Department" },
+          "placeholder": { "pl": "imię i nazwisko", "en": "first name and last name" },
+          "requiredWhen": { "key": "it_security_opinion", "equals": "TAK" },
+          "validation": "personName",
+          "hint": { "pl": "Imię i nazwisko osoby opiniującej.", "en": "First name and last name of the reviewer." }
+        }
+      ]
+    },
+    {
+      "id": "request",
+      "title": { "pl": "Wnioskuję o", "en": "I am requesting" },
+      "fields": [
+        {
+          "key": "request_type", "excel": "A24", "type": "select", "list": "REQUEST_TYPE", "width": "full",
+          "label": { "pl": "Rodzaj wniosku (proszę wybrać z listy)", "en": "Request type (please select from the list)" },
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "validity",
+      "title": { "pl": "Czas obowiązywania zdalnego dostępu", "en": "Remote access validity period" },
+      "fields": [
+        {
+          "key": "access_until", "excel": "B26", "type": "date", "width": "half",
+          "label": { "pl": "Do dnia (access until)", "en": "Until date" },
+          "required": true,
+          "validation": "accessUntil",
+          "hint": {
+            "pl": "Maksymalnie jeden rok od momentu złożenia wniosku (rok-miesiąc-dzień).",
+            "en": "Maximum one year from the date the request is submitted (yyyy-mm-dd)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "purpose",
+      "title": { "pl": "Cel i zakres prac realizowanych z wykorzystaniem zdalnego dostępu", "en": "Purpose and scope of work performed using remote access" },
+      "fields": [
+        {
+          "key": "purpose", "excel": "C28", "type": "text", "width": "full",
+          "label": { "pl": "Cel", "en": "Purpose" },
+          "required": true
+        },
+        {
+          "key": "work_scope", "excel": "C29", "type": "textarea", "width": "full",
+          "label": { "pl": "Zakres prac", "en": "Scope of work" },
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "company",
+      "title": { "pl": "Dane firmy zewnętrznej dla której ma być przydzielony zdalny dostęp", "en": "Data of the external company to be granted remote access" },
+      "fields": [
+        {
+          "key": "company_name", "excel": "C31", "type": "text", "width": "full", "saveAs": "clientName",
+          "label": { "pl": "Pełna nazwa firmy", "en": "Full company name" },
+          "required": true,
+          "hint": { "pl": "Konieczna każdorazowa weryfikacja w: https://ekrs.ms.gov.pl/web/wyszukiwarka-krs/strona-glowna/", "en": "Verification in the KRS register required each time: https://ekrs.ms.gov.pl/web/wyszukiwarka-krs/strona-glowna/" }
+        },
+        {
+          "key": "company_address", "excel": "C32", "type": "text", "width": "full", "saveAs": "clientAddress",
+          "label": { "pl": "Pełne dane firmy (adres siedziby)", "en": "Full company data (registered address)" },
+          "required": true
+        },
+        {
+          "key": "nip", "excel": "C33", "type": "text", "width": "half", "saveAs": "clientNip",
+          "label": { "pl": "NIP", "en": "NIP (tax number)" },
+          "placeholder": { "pl": "np. 1234567890", "en": "e.g. 1234567890" },
+          "required": true,
+          "validation": "nip",
+          "hint": { "pl": "10 cyfr z sumą kontrolną.", "en": "10 digits with checksum." }
+        },
+        {
+          "key": "share_capital", "excel": "C34", "type": "text", "width": "half", "required": true,
+          "label": { "pl": "Kapitał zakładowy", "en": "Share capital" },
+          "placeholder": { "pl": "np. 50 000 PLN", "en": "e.g. 50,000 PLN" },
+          "validation": "money",
+          "hint": { "pl": "Zgodnie z KRS, np. 50 000 PLN.", "en": "As in the KRS register, e.g. 50,000 PLN." }
+        },
+        {
+          "key": "krs_number", "excel": "C35", "type": "text", "width": "half",
+          "label": { "pl": "Numer KRS", "en": "KRS number" },
+          "placeholder": { "pl": "10 cyfr", "en": "10 digits" },
+          "required": true,
+          "validation": "krs",
+          "hint": { "pl": "10-cyfrowy numer rejestrowy.", "en": "10-digit registry number." }
+        },
+        {
+          "key": "krs_court", "excel": "C36", "type": "text", "width": "half",
+          "label": { "pl": "Sąd/Wydział rejestrujący podmiot w KRS", "en": "Court/department registering the entity in KRS" },
+          "required": true,
+          "hint": { "pl": "Konieczne uzupełnienie.", "en": "Completion required." }
+        },
+        {
+          "key": "representative", "excel": "C37", "type": "text", "width": "half",
+          "label": { "pl": "Reprezentant", "en": "Representative" },
+          "placeholder": { "pl": "imię i nazwisko", "en": "first name and last name" },
+          "required": true,
+          "validation": "personName",
+          "hint": { "pl": "Osoba upoważniona do podpisywania dokumentów porozumienia.", "en": "Person authorised to sign the agreement documents." }
+        },
+        {
+          "key": "contact_person", "excel": "C38", "type": "text", "width": "half",
+          "label": { "pl": "Przedstawiciel (osoba kontaktowa)", "en": "Representative (contact person)" },
+          "placeholder": { "pl": "imię i nazwisko", "en": "first name and last name" },
+          "required": true,
+          "validation": "personName",
+          "hint": { "pl": "Osoba upoważniona do odbierania oraz dystrybucji dokumentów VPN.", "en": "Person authorised to receive and distribute VPN documents." }
+        },
+        {
+          "key": "contact_phone", "excel": "D39", "type": "tel", "width": "half", "saveAs": "clientPhone",
+          "label": { "pl": "Telefon (przedstawiciel)", "en": "Phone (representative)" },
+          "placeholder": { "pl": "np. +48 123 456 789", "en": "e.g. +48 123 456 789" },
+          "required": true,
+          "validation": "phone",
+          "hint": { "pl": "Telefon komórkowy wymagany ze względu na odbiór kodu weryfikacyjnego z systemu NextFile.", "en": "Mobile phone required to receive the verification code from the NextFile system." }
+        },
+        {
+          "key": "contact_email", "excel": "F39", "type": "email", "width": "half", "saveAs": "clientEmail",
+          "label": { "pl": "E-mail (przedstawiciel)", "en": "E-mail (representative)" },
+          "required": true,
+          "validation": "email"
+        }
+      ]
+    },
+    {
+      "id": "applicant",
+      "title": { "pl": "Dane wnioskodawcy", "en": "Applicant data" },
+      "fields": [
+        {
+          "key": "applicant_name", "excel": "C43", "type": "text", "width": "half", "saveAs": "applicantName",
+          "label": { "pl": "Imię i nazwisko", "en": "First name and last name" },
+          "required": true,
+          "validation": "personName"
+        },
+        {
+          "key": "applicant_org_unit", "excel": "C44", "type": "text", "width": "half", "saveAs": "applicantOrg",
+          "label": { "pl": "Komórka organizacyjna", "en": "Organisational unit" },
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "acceptance",
+      "title": { "pl": "Akceptacja Zdalnego Dostępu", "en": "Remote Access Acceptance" },
+      "fields": [
+        {
+          "key": "access_acceptance", "excel": "F46", "type": "select", "list": "TAKNIE", "width": "half",
+          "label": {
+            "pl": "Uzyskano akceptację Właściciela Biznesowego Systemów na udzielenie zdalnego dostępu do określonych w niniejszym formularzu zasobów teleinformatycznych",
+            "en": "The Business Owner of the Systems has accepted granting remote access to the IT resources specified in this form"
+          },
+          "required": true
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "type": "table",
+      "title": { "pl": "Zakres Zdalnego dostępu", "en": "Scope of Remote Access" },
+      "note": { "pl": "Uzupełnij wiersz dla każdego serwera/zasobu — dodawaj i usuwaj wiersze przyciskami pod tabelą. Wypełnienie dowolnej komórki wiersza czyni go aktywnym.", "en": "Fill a row for each server/resource — add or remove rows with the buttons below the table. Filling any cell in a row makes it active." },
+      "maxRows": 15,
+      "minActiveRows": 1,
+      "example": {
+        "resource_service": "BORLAPPT01, RDP/3389, SSH/22",
+        "os": "Windows", "ip": "10.1.1.1", "environment": "TEST", "perm_level": "Użytkownik",
+        "purpose": "Serwer bazodanowy aplikacji Vitay", "modification": ""
+      },
+      "columns": [
+        { "key": "resource_service", "excel": "B57", "type": "text", "width": 2,
+          "label": { "pl": "Nazwa zasobu, USŁUGA/PORT", "en": "Resource name, SERVICE/PORT" },
+          "placeholder": { "pl": "np. BORLAPPT01, RDP/3389", "en": "e.g. BORLAPPT01, RDP/3389" },
+          "requiredInActiveRow": true,
+          "hint": { "pl": "Nazwa serwera/systemu oraz usługa i port.", "en": "Server/system name plus service and port." }
+        },
+        { "key": "os", "excel": "C57", "type": "select", "list": "OS", "width": 1, "requiredInActiveRow": true,
+          "label": { "pl": "System Operacyjny", "en": "Operating System" }
+        },
+        { "key": "ip", "excel": "D57", "type": "text", "width": 1,
+          "label": { "pl": "Adres IP", "en": "IP Address" },
+          "placeholder": { "pl": "np. 10.1.1.1", "en": "e.g. 10.1.1.1" },
+          "requiredInActiveRow": true,
+          "validation": "ip",
+          "hint": { "pl": "Adres IP urządzenia w danym systemie.", "en": "IP address of the device in the given system." }
+        },
+        { "key": "environment", "excel": "E57", "type": "select", "list": "ENV", "width": 1, "requiredInActiveRow": true,
+          "label": { "pl": "Środowisko", "en": "Environment" }
+        },
+        { "key": "perm_level", "excel": "F57", "type": "select", "list": "PERM", "width": 1, "requiredInActiveRow": true,
+          "label": { "pl": "Poziom uprawnień", "en": "Permission Level" }
+        },
+        { "key": "validity", "excel": "G57", "type": "autodate", "width": 1,
+          "label": { "pl": "Okres ważności uprawnień", "en": "Permission Validity Period" },
+          "hint": { "pl": "Uzupełniane automatycznie: data „do dnia” z sekcji czasowej.", "en": "Auto-filled: the 'until date' from the validity section." }
+        },
+        { "key": "purpose", "excel": "H57", "type": "text", "width": 2, "requiredInActiveRow": true,
+          "label": { "pl": "Przeznaczenie serwera", "en": "Server Purpose" }
+        },
+        { "key": "modification", "excel": "I57", "type": "select", "list": "MOD", "width": 1,
+          "label": { "pl": "Modyfikacja", "en": "Modification" },
+          "requiredInActiveRowWhen": { "key": "request_type", "equals": "MODYFIKACJA DOSTĘPU" },
+          "hint": { "pl": "Tylko w przypadku modyfikacji dostępu.", "en": "Only when modifying access." }
+        }
+      ]
+    },
+    {
+      "id": "persons",
+      "type": "table",
+      "title": { "pl": "Lista osób uprawnionych do zdalnego dostępu", "en": "List of persons authorised for remote access" },
+      "note": { "pl": "Jeden wiersz = jedna osoba. Dodawaj i usuwaj wiersze przyciskami pod tabelą.", "en": "One row = one person. Add and remove rows with the buttons below the table." },
+      "maxRows": 10,
+      "minActiveRows": 1,
+      "columns": [
+        { "key": "full_name", "excel": "B74", "type": "text", "width": 2,
+          "label": { "pl": "Imię i Nazwisko", "en": "First and Last Name" },
+          "requiredInActiveRow": true,
+          "validation": "personName"
+        },
+        { "key": "computer_model", "excel": "C74", "type": "text", "width": 2,
+          "label": { "pl": "Model oraz nr seryjny komputera", "en": "Computer model and serial number" },
+          "requiredInActiveRow": true,
+          "placeholder": { "pl": "np. Dell Latitude 5540, SN: ABC123", "en": "e.g. Dell Latitude 5540, SN: ABC123" }
+        },
+        { "key": "phone", "excel": "D74", "type": "tel", "width": 1,
+          "label": { "pl": "Numer telefonu komórkowego", "en": "Mobile phone number" },
+          "requiredInActiveRow": true,
+          "validation": "phone"
+        },
+        { "key": "email", "excel": "E74", "type": "email", "width": 2,
+          "label": { "pl": "Adres email", "en": "E-mail address" },
+          "requiredInActiveRow": true,
+          "validation": "email"
+        },
+        { "key": "modification", "excel": "F74", "type": "select", "list": "MOD", "width": 1,
+          "label": { "pl": "Modyfikacja", "en": "Modification" },
+          "requiredInActiveRowWhen": { "key": "request_type", "equals": "MODYFIKACJA DOSTĘPU" },
+          "hint": { "pl": "Tylko w przypadku modyfikacji dostępu.", "en": "Only when modifying access." }
+        }
+      ]
+    }
+  ],
+  "messages": {
+    "required": { "pl": "To pole jest wymagane do realizacji wniosku.", "en": "This field is required to process the request." },
+    "requiredWhen": { "pl": "To pole jest wymagane przy wybranej wartości innego pola.", "en": "This field is required based on another field's value." },
+    "requiredInRow": { "pl": "Wypełnij tę komórkę lub cały wiersz.", "en": "Fill this cell or leave the whole row empty." },
+    "email": { "pl": "Podaj poprawny adres e-mail, np. jan.kowalski@firma.pl", "en": "Enter a valid e-mail address, e.g. jan.kowalski@company.com" },
+    "phone": { "pl": "Podaj 9-cyfrowy numer telefonu (opcjonalnie z prefiksem +48).", "en": "Enter a 9-digit phone number (optionally with the +48 prefix)." },
+    "nip": { "pl": "NIP musi zawierać 10 cyfr i poprawną sumę kontrolną.", "en": "The NIP tax number must have 10 digits and a valid checksum." },
+    "krs": { "pl": "Numer KRS musi zawierać 10 cyfr.", "en": "The KRS number must have 10 digits." },
+    "ip": { "pl": "Podaj poprawny adres IPv4, np. 10.1.1.1 lub 192.168.0.1/24", "en": "Enter a valid IPv4 address, e.g. 10.1.1.1 or 192.168.0.1/24" },
+    "contractNo": { "pl": "Podaj numer zawierający co najmniej 3 znaki (litery/cyfry, dopuszczalne / - .)", "en": "Enter a number with at least 3 characters (letters/digits; / - . allowed)" },
+    "personName": { "pl": "Podaj imię i nazwisko (co najmniej 3 znaki).", "en": "Enter a first and last name (at least 3 characters)." },
+    "money": { "pl": "Podaj kwotę, np. 50 000 PLN", "en": "Enter an amount, e.g. 50,000 PLN" },
+    "date": { "pl": "Podaj poprawną datę (rok-miesiąc-dzień).", "en": "Enter a valid date (yyyy-mm-dd)." },
+    "dateMin2000": { "pl": "Data musi być późniejsza niż 1.1.2000.", "en": "The date must be later than 1 Jan 2000." },
+    "accessUntil": { "pl": "Data musi być późniejsza niż dziś i nie dłuższa niż 1 rok od złożenia wniosku.", "en": "The date must be in the future and no more than one year from today." },
+    "sectionNeedsRow": { "pl": "Dodaj co najmniej jeden wypełniony wiersz w tej tabeli.", "en": "Add at least one completed row to this table." }
+  }
+}
